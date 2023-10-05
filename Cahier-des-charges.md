@@ -120,6 +120,4 @@ inspirant de croissance personnelle et professionnelle.
 USHINAYA PROJECT illustre finalement l'évolution de l'art moderne, qui trouve de
 nouvelles façons d'interagir avec le public et de susciter des émotions intenses grâce à la technologie. Ce projet incarne la puissance de l'innovation et de l'imagination dans le domaine artistique, tout en invitant chacun à s'immerger dans l'univers créatif de l'auteur et à découvrir la photographie sous un jour entièrement nouveau.
 
-
-
 [Galery-VR-DiegoBabino.pdf](https://github.com/CFPT-ANTEC-PH/USHINAYA-Project/files/12609714/Galery-VR-DiegoBabino.pdf)
